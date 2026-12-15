@@ -377,3 +377,10 @@ Each script is independent. No unified guarantee.
 Read source code before running.
 ## 📄 License
 MIT
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=BrandonMcQuil/mailcheap)](https://github.com/BrandonMcQuil/mailcheap/graphs/contributors)
+## 📄 License
+MIT
