@@ -370,3 +370,10 @@ open target/site/jacoco/index.html
 ```
 
 Current coverage: **82%** (target: 85%)
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
